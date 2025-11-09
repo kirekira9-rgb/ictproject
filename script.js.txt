@@ -1,0 +1,19 @@
+const greetBtn = document.getElementById("greetBtn");
+if(greetBtn){
+greetBtn.addEventListener("click", () => {
+document.getElementById("greetText").innerText = "Hello! Thanks for visiting my website!";
+});
+}
+
+function showProduct(name){
+const productText = document.getElementById("productText");
+if(productText){
+productText.innerText = `You selected ${name}!`;
+}
+}
+
+function submitForm(event){
+event.preventDefault();
+document.getElementById("formResponse").innerText = "Thank you! Your message has been sent.";
+document.getElementById("contactForm").reset();
+}
